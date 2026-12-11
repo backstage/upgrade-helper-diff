@@ -1,0 +1,140 @@
+diff --git a/backstage.json b/backstage.json
+index c809b9f..27f3216 100644
+--- a/backstage.json
++++ b/backstage.json
+@@ -1,3 +1,3 @@
+ {
+-  "version": "1.57.0-next.0"
++  "version": "1.57.0-next.1"
+ }
+diff --git a/package.json b/package.json
+index 0d84862..ac74a31 100644
+--- a/package.json
++++ b/package.json
+@@ -5,3 +5,3 @@
+   "engines": {
+-    "node": "22 || 24"
++    "node": "^24.15.0 || ^26.13.0"
+   },
+@@ -38,3 +38,3 @@
+   "devDependencies": {
+-    "@backstage/cli": "^0.36.8-next.0",
++    "@backstage/cli": "^0.36.8-next.1",
+     "@backstage/cli-defaults": "^0.1.8-next.0",
+@@ -48,3 +48,3 @@
+     "prettier": "^2.3.2",
+-    "typescript": "~5.8.0"
++    "typescript": "~5.9.0"
+   },
+diff --git a/packages/app/package.json b/packages/app/package.json
+index 91479d3..0a5695b 100644
+--- a/packages/app/package.json
++++ b/packages/app/package.json
+@@ -16,27 +16,27 @@
+   "dependencies": {
+-    "@backstage/cli": "^0.36.8-next.0",
++    "@backstage/cli": "^0.36.8-next.1",
+     "@backstage/core-components": "^0.18.16-next.0",
+-    "@backstage/core-plugin-api": "^1.12.12-next.0",
+-    "@backstage/frontend-defaults": "^0.5.8-next.0",
+-    "@backstage/frontend-plugin-api": "^0.18.3-next.0",
++    "@backstage/core-plugin-api": "^1.12.12-next.1",
++    "@backstage/frontend-defaults": "^0.5.8-next.1",
++    "@backstage/frontend-plugin-api": "^0.19.0-next.1",
+     "@backstage/integration-react": "^1.2.24-next.0",
+-    "@backstage/plugin-api-docs": "^0.14.7-next.0",
+-    "@backstage/plugin-app-react": "^0.2.9-next.0",
+-    "@backstage/plugin-app-visualizer": "^0.2.10-next.0",
+-    "@backstage/plugin-auth": "^0.1.14-next.0",
+-    "@backstage/plugin-catalog": "^2.0.11-next.0",
+-    "@backstage/plugin-catalog-graph": "^0.6.10-next.0",
+-    "@backstage/plugin-catalog-import": "^0.13.20-next.0",
+-    "@backstage/plugin-home": "^0.9.12-next.0",
+-    "@backstage/plugin-home-react": "^0.1.44-next.0",
+-    "@backstage/plugin-kubernetes": "^0.12.25-next.0",
+-    "@backstage/plugin-notifications": "^0.6.2-next.0",
+-    "@backstage/plugin-org": "^0.8.1-next.0",
+-    "@backstage/plugin-scaffolder": "^1.41.0-next.0",
+-    "@backstage/plugin-search": "^1.7.10-next.0",
+-    "@backstage/plugin-app-module-user-settings": "^0.1.4-next.0",
+-    "@backstage/plugin-signals": "^0.0.37-next.0",
+-    "@backstage/plugin-techdocs": "^1.19.1-next.0",
+-    "@backstage/plugin-techdocs-module-addons-contrib": "^1.1.42-next.0",
+-    "@backstage/plugin-user-settings": "^0.9.9-next.0",
++    "@backstage/plugin-api-docs": "^0.14.7-next.1",
++    "@backstage/plugin-app-react": "^0.3.0-next.1",
++    "@backstage/plugin-app-visualizer": "^0.2.10-next.1",
++    "@backstage/plugin-auth": "^0.1.14-next.1",
++    "@backstage/plugin-catalog": "^2.0.11-next.1",
++    "@backstage/plugin-catalog-graph": "^0.6.10-next.1",
++    "@backstage/plugin-catalog-import": "^0.13.20-next.1",
++    "@backstage/plugin-home": "^0.9.12-next.1",
++    "@backstage/plugin-home-react": "^0.1.44-next.1",
++    "@backstage/plugin-kubernetes": "^0.12.25-next.1",
++    "@backstage/plugin-notifications": "^0.6.2-next.1",
++    "@backstage/plugin-org": "^0.8.1-next.1",
++    "@backstage/plugin-scaffolder": "^1.41.0-next.1",
++    "@backstage/plugin-search": "^1.7.10-next.1",
++    "@backstage/plugin-app-module-user-settings": "^0.1.4-next.1",
++    "@backstage/plugin-signals": "^0.0.37-next.1",
++    "@backstage/plugin-techdocs": "^1.19.1-next.1",
++    "@backstage/plugin-techdocs-module-addons-contrib": "^1.1.42-next.1",
++    "@backstage/plugin-user-settings": "^0.9.9-next.1",
+     "@backstage/ui": "^0.19.0",
+@@ -50,3 +50,3 @@
+   "devDependencies": {
+-    "@backstage/frontend-test-utils": "^0.7.0-next.0",
++    "@backstage/frontend-test-utils": "^0.7.0-next.1",
+     "@playwright/test": "^1.32.3",
+diff --git a/packages/backend/package.json b/packages/backend/package.json
+index feacb67..91b43c0 100644
+--- a/packages/backend/package.json
++++ b/packages/backend/package.json
+@@ -18,15 +18,15 @@
+   "dependencies": {
+-    "@backstage/backend-defaults": "^0.18.2-next.0",
++    "@backstage/backend-defaults": "^0.18.2-next.1",
+     "@backstage/config": "^1.3.10",
+     "@backstage/plugin-app-backend": "^0.5.20-next.0",
+-    "@backstage/plugin-auth-backend": "^0.30.3-next.0",
++    "@backstage/plugin-auth-backend": "^0.30.3-next.1",
+     "@backstage/plugin-auth-backend-module-github-provider": "^0.5.9-next.0",
+     "@backstage/plugin-auth-backend-module-guest-provider": "^0.2.25-next.0",
+-    "@backstage/plugin-auth-node": "^0.7.8-next.0",
+-    "@backstage/plugin-catalog-backend": "^4.0.3-next.0",
+-    "@backstage/plugin-catalog-backend-module-logs": "^0.1.28-next.0",
+-    "@backstage/plugin-catalog-backend-module-scaffolder-entity-model": "^0.2.26-next.0",
+-    "@backstage/plugin-kubernetes-backend": "^0.21.13-next.0",
+-    "@backstage/plugin-mcp-actions-backend": "^0.2.4-next.0",
+-    "@backstage/plugin-notifications-backend": "^0.6.11-next.0",
++    "@backstage/plugin-auth-node": "^0.7.8-next.1",
++    "@backstage/plugin-catalog-backend": "^4.0.3-next.1",
++    "@backstage/plugin-catalog-backend-module-logs": "^0.1.28-next.1",
++    "@backstage/plugin-catalog-backend-module-scaffolder-entity-model": "^0.2.26-next.1",
++    "@backstage/plugin-kubernetes-backend": "^0.21.13-next.1",
++    "@backstage/plugin-mcp-actions-backend": "^0.2.4-next.1",
++    "@backstage/plugin-notifications-backend": "^0.6.11-next.1",
+     "@backstage/plugin-permission-backend": "^0.7.18-next.0",
+@@ -36,3 +36,3 @@
+     "@backstage/plugin-proxy-backend": "^0.6.20-next.0",
+-    "@backstage/plugin-scaffolder-backend": "^4.2.2-next.0",
++    "@backstage/plugin-scaffolder-backend": "^4.3.0-next.1",
+     "@backstage/plugin-scaffolder-backend-module-github": "^0.10.2-next.0",
+@@ -40,8 +40,8 @@
+     "@backstage/plugin-search-backend": "^2.1.9-next.0",
+-    "@backstage/plugin-search-backend-module-catalog": "^0.3.21-next.0",
++    "@backstage/plugin-search-backend-module-catalog": "^0.3.21-next.1",
+     "@backstage/plugin-search-backend-module-pg": "^0.5.61-next.0",
+-    "@backstage/plugin-search-backend-module-techdocs": "^0.4.20-next.0",
++    "@backstage/plugin-search-backend-module-techdocs": "^0.4.20-next.1",
+     "@backstage/plugin-search-backend-node": "^1.4.10-next.0",
+-    "@backstage/plugin-signals-backend": "^0.3.21-next.0",
+-    "@backstage/plugin-techdocs-backend": "^2.4.1-next.0",
++    "@backstage/plugin-signals-backend": "^0.3.21-next.1",
++    "@backstage/plugin-techdocs-backend": "^2.4.2-next.1",
+     "@backstage/plugin-user-settings-backend": "^0.4.9-next.0",
+@@ -53,3 +53,3 @@
+   "devDependencies": {
+-    "@backstage/cli": "^0.36.8-next.0"
++    "@backstage/cli": "^0.36.8-next.1"
+   },
